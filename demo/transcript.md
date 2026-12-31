@@ -1,6 +1,6 @@
 # Company OS: 10-minute demo transcript
 
-A narrated replay of the real offline CLI run. All business data is synthetic.
+Written explanation accompanying the silent replay of the real offline CLI run. All business data is synthetic.
 
 ## 00:00 — The autonomous company experiment
 

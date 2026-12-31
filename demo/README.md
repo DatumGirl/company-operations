@@ -1,6 +1,6 @@
 # Company OS: 10-minute demonstration
 
-This directory contains actual outputs from the project's deterministic two-day CLI run, a narrated walkthrough transcript and its chapter timestamps. All business data and external actions are simulated. No actual customers, revenue, outreach, posting or spending are involved.
+This directory contains actual outputs from the project's deterministic two-day CLI run, a written walkthrough transcript and its chapter timestamps. All business data and external actions are simulated. No actual customers, revenue, outreach, posting or spending are involved.
 
 ## Reproduce the demo
 
@@ -32,12 +32,12 @@ On day one the campaign proposal is simulated-executed and lead outreach is reje
 - `day1-status.json`, `day2-status.json`: status snapshots after the recorded decisions.
 - `day1-trace.json`, `day2-trace.json`: audit events including progressive discovery.
 - `day1-artifacts.json`, `day2-artifacts.json`: business work products.
-- `transcript.md`: narrated demo with chapters.
+- `transcript.md`: written explanation with chapters.
 - `chapters.json`: playback timing.
 - `run_demo.sh`: reproduces the run.
 
-The narrated replay demonstrates the tested offline backend. The optional live-model backend and real company integrations are not part of this run.
+The silent visual replay demonstrates the tested offline backend. The optional live-model backend and real company integrations are not part of this run.
 
-## Render the narrated walkthrough
+## Render the silent walkthrough
 
-The attached MP4 is a 10-minute, 720p narrated replay of the CLI results using synthetic narration. To regenerate it on Linux, install Python Pillow, FFmpeg with the `flite` and `libx264` filters/encoders, and DejaVu Sans fonts. Then run `python demo/render.py`. The renderer uses the scene script in `story.py` and writes temporary frames and narration files next to the output; avoid checking those intermediates in. The rendering is a replay, not a live business execution.
+The [10-minute MP4](Company_OS_10_minute_demo.mp4) is a 720p silent visual replay of the CLI results with no audio track. To regenerate it on Linux, install Python Pillow, FFmpeg with the `libx264` encoder, and DejaVu Sans fonts. Run `python demo/render.py`. The renderer uses `story.py` and the recorded chapter times; no speech synthesizer is needed. It writes temporary frames next to the output; avoid checking those intermediates in. This is a replay, not a live business execution.

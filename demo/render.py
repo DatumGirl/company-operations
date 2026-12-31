@@ -1,9 +1,7 @@
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 from story import SCENES
-import subprocess, wave, math, json, textwrap
-from concurrent.futures import ThreadPoolExecutor
-import shutil
+import subprocess, math, json
 ROOT=Path(__file__).resolve().parent
 W,H=1280,720
 DARK=(11,20,36)
@@ -75,47 +73,18 @@ def render(i,scene,stage):
 def run(cmd): subprocess.run(cmd,check=True)
 def duration(path):
     return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',str(path)]))
-def voice(i):
-    text=ROOT/f'voice-{i:02d}.txt'
-    text.write_text(SCENES[i][3],encoding='utf-8')
-    out=ROOT/f'raw-{i:02d}.wav'
-    run(['ffmpeg','-hide_banner','-loglevel','error','-y','-f','lavfi','-i',f'flite=textfile={text}:voice=slt','-ar','22050','-ac','1',str(out)])
-    return duration(out)
 def main():
-    with ThreadPoolExecutor(max_workers=4) as ex: raw=list(ex.map(voice,range(len(SCENES))))
-    factor=sum(raw)/(598.0-len(SCENES)*0.6)
-    print('narration raw',sum(raw),'speed factor',factor,flush=True)
-    if not .5<=factor<=2: raise ValueError('unexpected narration tempo')
-    durations=[]
-    with wave.open(str(ROOT/'narration.wav'),'wb') as full:
-        full.setnchannels(1);full.setsampwidth(2);full.setframerate(22050)
-        for i,scene in enumerate(SCENES):
-            render(i,scene,1);render(i,scene,2)
-            output=ROOT/f'voice-{i:02d}.wav'
-            run(['ffmpeg','-hide_banner','-loglevel','error','-y','-i',str(ROOT/f'raw-{i:02d}.wav'),'-af',f'atempo={factor:.6f},apad=pad_dur=0.6','-ar','22050','-ac','1',str(output)])
-            with wave.open(str(output),'rb') as v:
-                f=v.readframes(v.getnframes()); full.writeframes(f); durations.append(len(f)/2/22050)
-        current=sum(durations)
-        extra=max(0,600-current)
-        full.writeframes(b'\x00\x00'*round(extra*22050))
-        durations[-1]+=extra
-    # Make visual replay frames appear progressively while the narration describes the work.
+    # Reproduce the silent video using the recorded chapter durations.
+    chapters=json.loads((ROOT/'chapters.json').read_text())
     concat=['ffconcat version 1.0']
-    chapters=[]
-    cursor=0
-    for i,(span,scene) in enumerate(zip(durations,SCENES)):
+    for i,chapter in enumerate(chapters):
+        render(i,SCENES[i],1)
+        render(i,SCENES[i],2)
+        span=chapter['end_seconds']-chapter['start_seconds']
         first=span*.48
         concat.extend([f"file 'frame-{i:02d}-1.png'",f'duration {first:.5f}',f"file 'frame-{i:02d}-2.png'",f'duration {span-first:.5f}'])
-        chapters.append({'scene':i+1,'title':scene[0],'start_seconds':round(cursor,2),'end_seconds':round(cursor+span,2)})
-        cursor+=span
     concat.append(f"file 'frame-{len(SCENES)-1:02d}-2.png'")
     (ROOT/'frames.ffconcat').write_text('\n'.join(concat)+'\n')
-    (ROOT/'chapters.json').write_text(json.dumps(chapters,indent=2)+'\n')
-    md=['# Company OS: 10-minute demo transcript','', 'A narrated replay of the real offline CLI run. All business data is synthetic.','']
-    for scene,ch in zip(SCENES,chapters):
-        starts=int(ch['start_seconds']);md.extend([f"## {starts//60:02d}:{starts%60:02d} — {scene[0]}",'',scene[3],''])
-    (ROOT/'transcript.md').write_text('\n'.join(md))
-    # Efficient H.264 video: slides change at narrative beats, audio is the main timing track.
-    run(['ffmpeg','-hide_banner','-loglevel','error','-y','-f','concat','-safe','0','-i',str(ROOT/'frames.ffconcat'),'-i',str(ROOT/'narration.wav'),'-vf','fps=2,format=yuv420p','-c:v','libx264','-preset','fast','-crf','24','-threads','4','-c:a','aac','-b:a','48k','-ar','22050','-movflags','+faststart','-t','600',str(ROOT/'Company_OS_10_minute_demo.mp4')])
-    print('video seconds',duration(ROOT/'Company_OS_10_minute_demo.mp4'),'audio seconds',duration(ROOT/'narration.wav'),flush=True)
+    run(['ffmpeg','-hide_banner','-loglevel','error','-y','-f','concat','-safe','0','-i',str(ROOT/'frames.ffconcat'),'-vf','fps=2,format=yuv420p','-c:v','libx264','-preset','fast','-crf','24','-threads','4','-an','-movflags','+faststart','-t','600',str(ROOT/'Company_OS_10_minute_demo.mp4')])
+    print('video seconds',duration(ROOT/'Company_OS_10_minute_demo.mp4'),flush=True)
 if __name__=='__main__': main()

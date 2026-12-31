@@ -146,4 +146,4 @@ Inspired by the general concept of a founder overseeing an AI-assisted business 
 
 ## Ten-minute walkthrough
 
-See [demo/](demo/README.md) for the actual two-day run outputs, audit traces, reproducible script and narrated walkthrough.
+See [demo/](demo/README.md) for the actual two-day run outputs, audit traces, reproducible script and silent visual walkthrough and written transcript.
