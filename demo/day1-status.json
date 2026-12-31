@@ -1,0 +1,125 @@
+{
+  "company": "Northstar AI Studio",
+  "date": "2027-01-01",
+  "simulation": true,
+  "tasks": [
+    {
+      "id": "kickoff",
+      "role": "ceo",
+      "status": "done",
+      "error": null
+    },
+    {
+      "id": "research",
+      "role": "research",
+      "status": "done",
+      "error": null
+    },
+    {
+      "id": "campaign",
+      "role": "marketing",
+      "status": "done",
+      "error": null
+    },
+    {
+      "id": "pipeline",
+      "role": "sales",
+      "status": "done",
+      "error": null
+    },
+    {
+      "id": "delivery",
+      "role": "delivery",
+      "status": "done",
+      "error": null
+    },
+    {
+      "id": "support",
+      "role": "support",
+      "status": "done",
+      "error": null
+    },
+    {
+      "id": "finance",
+      "role": "finance",
+      "status": "done",
+      "error": null
+    },
+    {
+      "id": "analytics",
+      "role": "analytics",
+      "status": "done",
+      "error": null
+    },
+    {
+      "id": "digest",
+      "role": "ceo",
+      "status": "done",
+      "error": null
+    }
+  ],
+  "digest": {
+    "company": "Northstar AI Studio",
+    "day": "2027-01-01",
+    "disclaimer": "Simulated company; no real-world actions executed.",
+    "next_day_learning": {
+      "data_source": "synthetic prior-day fixture; do not treat as today’s results",
+      "hypothesis": "Test a clearer demo CTA rather than increasing spend.",
+      "next_experiment": "Compare two CTA drafts; collect enough evidence before scaling."
+    },
+    "pending_approvals": [
+      "2027-01-01:campaign:publish_campaign",
+      "2027-01-01:pipeline:contact_leads"
+    ],
+    "summary": "Prepared market, campaign, sales, operations, customer support, finance and analytics work. Founder review required for distribution and outreach.",
+    "workstreams": {
+      "analytics": "done",
+      "campaign": "done",
+      "delivery": "done",
+      "finance": "done",
+      "kickoff": "done",
+      "pipeline": "done",
+      "research": "done",
+      "support": "done"
+    }
+  },
+  "approvals": [
+    {
+      "id": "2027-01-01:campaign:publish_campaign",
+      "day": "2027-01-01",
+      "task": "campaign",
+      "action": "publish_campaign",
+      "payload": {
+        "channel": "LinkedIn",
+        "draft": "Stop losing time to appointment reminders. Request a demo of a privacy-first workflow.",
+        "experiment": "Establish a baseline",
+        "kpi": "qualified demo requests",
+        "status": "internal draft",
+        "variants": [
+          "Stop losing time to appointment reminders. Request a demo of a privacy-first workflow."
+        ]
+      },
+      "cost": 20.0,
+      "status": "simulated_executed",
+      "decision": "operator approved simulation"
+    },
+    {
+      "id": "2027-01-01:pipeline:contact_leads",
+      "day": "2027-01-01",
+      "task": "pipeline",
+      "action": "contact_leads",
+      "payload": {
+        "draft": "Would a short discovery call about your repetitive workflow be useful?",
+        "lead_ids": [
+          "L-101",
+          "L-102"
+        ]
+      },
+      "cost": 0.0,
+      "status": "rejected",
+      "decision": "operator rejected"
+    }
+  ],
+  "trace_events": 57,
+  "actual_external_actions": 0
+}

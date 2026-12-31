@@ -1,0 +1,7 @@
+frame-*.png
+raw-*.wav
+voice-*.txt
+voice-*.wav
+narration.wav
+frames.ffconcat
+__pycache__/

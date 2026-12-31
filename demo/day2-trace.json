@@ -1,0 +1,776 @@
+[
+  {
+    "seq": 58,
+    "day": "2027-01-02",
+    "task": "kickoff",
+    "role": "ceo",
+    "event": "agent_started",
+    "detail": {
+      "persona": "Alex",
+      "title": "CEO"
+    },
+    "at": "2026-12-31T00:47:44.136583+00:00"
+  },
+  {
+    "seq": 59,
+    "day": "2027-01-02",
+    "task": "kickoff",
+    "role": "ceo",
+    "event": "skill_discovery",
+    "detail": {
+      "full_instructions_loaded": false,
+      "metadata": [
+        {
+          "capability": "operating plan",
+          "description": "Set goals, budget and delegate work.",
+          "id": "operating-plan",
+          "risk": "internal"
+        }
+      ],
+      "remaining": [
+        "operating plan"
+      ]
+    },
+    "at": "2026-12-31T00:47:44.136979+00:00"
+  },
+  {
+    "seq": 60,
+    "day": "2027-01-02",
+    "task": "kickoff",
+    "role": "ceo",
+    "event": "skill_activated",
+    "detail": {
+      "instruction_chars": 226,
+      "risk": "internal",
+      "skill": "operating-plan"
+    },
+    "at": "2026-12-31T00:47:44.137358+00:00"
+  },
+  {
+    "seq": 61,
+    "day": "2027-01-02",
+    "task": "kickoff",
+    "role": "ceo",
+    "event": "skill_completed",
+    "detail": {
+      "capability": "operating plan",
+      "skill": "operating-plan"
+    },
+    "at": "2026-12-31T00:47:44.138260+00:00"
+  },
+  {
+    "seq": 62,
+    "day": "2027-01-02",
+    "task": "kickoff",
+    "role": "ceo",
+    "event": "agent_completed",
+    "detail": {},
+    "at": "2026-12-31T00:47:44.138390+00:00"
+  },
+  {
+    "seq": 63,
+    "day": "2027-01-02",
+    "task": "research",
+    "role": "research",
+    "event": "agent_started",
+    "detail": {
+      "persona": "Riya",
+      "title": "Market Researcher"
+    },
+    "at": "2026-12-31T00:47:44.138539+00:00"
+  },
+  {
+    "seq": 64,
+    "day": "2027-01-02",
+    "task": "research",
+    "role": "research",
+    "event": "skill_discovery",
+    "detail": {
+      "full_instructions_loaded": false,
+      "metadata": [
+        {
+          "capability": "market research",
+          "description": "Study a synthetic market and identify opportunity.",
+          "id": "market-research",
+          "risk": "internal"
+        },
+        {
+          "capability": "market research",
+          "description": "Quick alternative for a time-constrained market scan.",
+          "id": "market-research-lite",
+          "risk": "internal"
+        }
+      ],
+      "remaining": [
+        "market research"
+      ]
+    },
+    "at": "2026-12-31T00:47:44.138599+00:00"
+  },
+  {
+    "seq": 65,
+    "day": "2027-01-02",
+    "task": "research",
+    "role": "research",
+    "event": "skill_activated",
+    "detail": {
+      "instruction_chars": 263,
+      "risk": "internal",
+      "skill": "market-research"
+    },
+    "at": "2026-12-31T00:47:44.138892+00:00"
+  },
+  {
+    "seq": 66,
+    "day": "2027-01-02",
+    "task": "research",
+    "role": "research",
+    "event": "skill_completed",
+    "detail": {
+      "capability": "market research",
+      "skill": "market-research"
+    },
+    "at": "2026-12-31T00:47:44.139084+00:00"
+  },
+  {
+    "seq": 67,
+    "day": "2027-01-02",
+    "task": "research",
+    "role": "research",
+    "event": "agent_completed",
+    "detail": {},
+    "at": "2026-12-31T00:47:44.139177+00:00"
+  },
+  {
+    "seq": 68,
+    "day": "2027-01-02",
+    "task": "delivery",
+    "role": "delivery",
+    "event": "agent_started",
+    "detail": {
+      "persona": "Jordan",
+      "title": "Operations Lead"
+    },
+    "at": "2026-12-31T00:47:44.139263+00:00"
+  },
+  {
+    "seq": 69,
+    "day": "2027-01-02",
+    "task": "delivery",
+    "role": "delivery",
+    "event": "skill_discovery",
+    "detail": {
+      "full_instructions_loaded": false,
+      "metadata": [
+        {
+          "capability": "delivery planning",
+          "description": "Review backlog and plan quality gates.",
+          "id": "delivery-planning",
+          "risk": "internal"
+        }
+      ],
+      "remaining": [
+        "delivery planning"
+      ]
+    },
+    "at": "2026-12-31T00:47:44.139334+00:00"
+  },
+  {
+    "seq": 70,
+    "day": "2027-01-02",
+    "task": "delivery",
+    "role": "delivery",
+    "event": "skill_activated",
+    "detail": {
+      "instruction_chars": 197,
+      "risk": "internal",
+      "skill": "delivery-planning"
+    },
+    "at": "2026-12-31T00:47:44.139519+00:00"
+  },
+  {
+    "seq": 71,
+    "day": "2027-01-02",
+    "task": "delivery",
+    "role": "delivery",
+    "event": "skill_completed",
+    "detail": {
+      "capability": "delivery planning",
+      "skill": "delivery-planning"
+    },
+    "at": "2026-12-31T00:47:44.139644+00:00"
+  },
+  {
+    "seq": 72,
+    "day": "2027-01-02",
+    "task": "delivery",
+    "role": "delivery",
+    "event": "agent_completed",
+    "detail": {},
+    "at": "2026-12-31T00:47:44.140031+00:00"
+  },
+  {
+    "seq": 73,
+    "day": "2027-01-02",
+    "task": "campaign",
+    "role": "marketing",
+    "event": "agent_started",
+    "detail": {
+      "persona": "Maya",
+      "title": "Growth Marketer"
+    },
+    "at": "2026-12-31T00:47:44.140213+00:00"
+  },
+  {
+    "seq": 74,
+    "day": "2027-01-02",
+    "task": "campaign",
+    "role": "marketing",
+    "event": "skill_discovery",
+    "detail": {
+      "full_instructions_loaded": false,
+      "metadata": [
+        {
+          "capability": "content strategy",
+          "description": "Draft an experiment from the market findings.",
+          "id": "content-strategy",
+          "risk": "internal"
+        }
+      ],
+      "remaining": [
+        "content strategy",
+        "distribution proposal"
+      ]
+    },
+    "at": "2026-12-31T00:47:44.140353+00:00"
+  },
+  {
+    "seq": 75,
+    "day": "2027-01-02",
+    "task": "campaign",
+    "role": "marketing",
+    "event": "skill_activated",
+    "detail": {
+      "instruction_chars": 257,
+      "risk": "internal",
+      "skill": "content-strategy"
+    },
+    "at": "2026-12-31T00:47:44.140581+00:00"
+  },
+  {
+    "seq": 76,
+    "day": "2027-01-02",
+    "task": "campaign",
+    "role": "marketing",
+    "event": "reference_loaded",
+    "detail": {
+      "reference": "brand.md",
+      "skill": "content-strategy"
+    },
+    "at": "2026-12-31T00:47:44.140740+00:00"
+  },
+  {
+    "seq": 77,
+    "day": "2027-01-02",
+    "task": "campaign",
+    "role": "marketing",
+    "event": "skill_completed",
+    "detail": {
+      "capability": "content strategy",
+      "skill": "content-strategy"
+    },
+    "at": "2026-12-31T00:47:44.141282+00:00"
+  },
+  {
+    "seq": 78,
+    "day": "2027-01-02",
+    "task": "campaign",
+    "role": "marketing",
+    "event": "skill_discovery",
+    "detail": {
+      "full_instructions_loaded": false,
+      "metadata": [
+        {
+          "capability": "distribution proposal",
+          "description": "Request an approval to publish a campaign and allocate budget.",
+          "id": "distribution-proposal",
+          "risk": "approval"
+        }
+      ],
+      "remaining": [
+        "distribution proposal"
+      ]
+    },
+    "at": "2026-12-31T00:47:44.141527+00:00"
+  },
+  {
+    "seq": 79,
+    "day": "2027-01-02",
+    "task": "campaign",
+    "role": "marketing",
+    "event": "skill_activated",
+    "detail": {
+      "instruction_chars": 255,
+      "risk": "approval",
+      "skill": "distribution-proposal"
+    },
+    "at": "2026-12-31T00:47:44.141715+00:00"
+  },
+  {
+    "seq": 80,
+    "day": "2027-01-02",
+    "task": "campaign",
+    "role": "marketing",
+    "event": "skill_completed",
+    "detail": {
+      "capability": "distribution proposal",
+      "skill": "distribution-proposal"
+    },
+    "at": "2026-12-31T00:47:44.142286+00:00"
+  },
+  {
+    "seq": 81,
+    "day": "2027-01-02",
+    "task": "campaign",
+    "role": "marketing",
+    "event": "agent_completed",
+    "detail": {},
+    "at": "2026-12-31T00:47:44.142532+00:00"
+  },
+  {
+    "seq": 82,
+    "day": "2027-01-02",
+    "task": "pipeline",
+    "role": "sales",
+    "event": "agent_started",
+    "detail": {
+      "persona": "Sam",
+      "title": "Sales Lead"
+    },
+    "at": "2026-12-31T00:47:44.143187+00:00"
+  },
+  {
+    "seq": 83,
+    "day": "2027-01-02",
+    "task": "pipeline",
+    "role": "sales",
+    "event": "skill_discovery",
+    "detail": {
+      "full_instructions_loaded": false,
+      "metadata": [
+        {
+          "capability": "lead qualification",
+          "description": "Score sample inbound opportunities.",
+          "id": "lead-qualification",
+          "risk": "internal"
+        }
+      ],
+      "remaining": [
+        "lead qualification",
+        "outreach proposal"
+      ]
+    },
+    "at": "2026-12-31T00:47:44.143266+00:00"
+  },
+  {
+    "seq": 84,
+    "day": "2027-01-02",
+    "task": "pipeline",
+    "role": "sales",
+    "event": "skill_activated",
+    "detail": {
+      "instruction_chars": 210,
+      "risk": "internal",
+      "skill": "lead-qualification"
+    },
+    "at": "2026-12-31T00:47:44.143491+00:00"
+  },
+  {
+    "seq": 85,
+    "day": "2027-01-02",
+    "task": "pipeline",
+    "role": "sales",
+    "event": "skill_completed",
+    "detail": {
+      "capability": "lead qualification",
+      "skill": "lead-qualification"
+    },
+    "at": "2026-12-31T00:47:44.143692+00:00"
+  },
+  {
+    "seq": 86,
+    "day": "2027-01-02",
+    "task": "pipeline",
+    "role": "sales",
+    "event": "skill_discovery",
+    "detail": {
+      "full_instructions_loaded": false,
+      "metadata": [
+        {
+          "capability": "outreach proposal",
+          "description": "Draft an outreach request for qualified leads.",
+          "id": "outreach-proposal",
+          "risk": "approval"
+        }
+      ],
+      "remaining": [
+        "outreach proposal"
+      ]
+    },
+    "at": "2026-12-31T00:47:44.143753+00:00"
+  },
+  {
+    "seq": 87,
+    "day": "2027-01-02",
+    "task": "pipeline",
+    "role": "sales",
+    "event": "skill_activated",
+    "detail": {
+      "instruction_chars": 271,
+      "risk": "approval",
+      "skill": "outreach-proposal"
+    },
+    "at": "2026-12-31T00:47:44.143978+00:00"
+  },
+  {
+    "seq": 88,
+    "day": "2027-01-02",
+    "task": "pipeline",
+    "role": "sales",
+    "event": "skill_completed",
+    "detail": {
+      "capability": "outreach proposal",
+      "skill": "outreach-proposal"
+    },
+    "at": "2026-12-31T00:47:44.144260+00:00"
+  },
+  {
+    "seq": 89,
+    "day": "2027-01-02",
+    "task": "pipeline",
+    "role": "sales",
+    "event": "agent_completed",
+    "detail": {},
+    "at": "2026-12-31T00:47:44.144408+00:00"
+  },
+  {
+    "seq": 90,
+    "day": "2027-01-02",
+    "task": "support",
+    "role": "support",
+    "event": "agent_started",
+    "detail": {
+      "persona": "Taylor",
+      "title": "Customer Success"
+    },
+    "at": "2026-12-31T00:47:44.144605+00:00"
+  },
+  {
+    "seq": 91,
+    "day": "2027-01-02",
+    "task": "support",
+    "role": "support",
+    "event": "skill_discovery",
+    "detail": {
+      "full_instructions_loaded": false,
+      "metadata": [
+        {
+          "capability": "support triage",
+          "description": "Categorize customer requests and create internal reply drafts.",
+          "id": "support-triage",
+          "risk": "internal"
+        }
+      ],
+      "remaining": [
+        "support triage"
+      ]
+    },
+    "at": "2026-12-31T00:47:44.144659+00:00"
+  },
+  {
+    "seq": 92,
+    "day": "2027-01-02",
+    "task": "support",
+    "role": "support",
+    "event": "skill_activated",
+    "detail": {
+      "instruction_chars": 240,
+      "risk": "internal",
+      "skill": "support-triage"
+    },
+    "at": "2026-12-31T00:47:44.145072+00:00"
+  },
+  {
+    "seq": 93,
+    "day": "2027-01-02",
+    "task": "support",
+    "role": "support",
+    "event": "skill_completed",
+    "detail": {
+      "capability": "support triage",
+      "skill": "support-triage"
+    },
+    "at": "2026-12-31T00:47:44.145235+00:00"
+  },
+  {
+    "seq": 94,
+    "day": "2027-01-02",
+    "task": "support",
+    "role": "support",
+    "event": "agent_completed",
+    "detail": {},
+    "at": "2026-12-31T00:47:44.145561+00:00"
+  },
+  {
+    "seq": 95,
+    "day": "2027-01-02",
+    "task": "finance",
+    "role": "finance",
+    "event": "agent_started",
+    "detail": {
+      "persona": "Morgan",
+      "title": "Finance Controller"
+    },
+    "at": "2026-12-31T00:47:44.145902+00:00"
+  },
+  {
+    "seq": 96,
+    "day": "2027-01-02",
+    "task": "finance",
+    "role": "finance",
+    "event": "skill_discovery",
+    "detail": {
+      "full_instructions_loaded": false,
+      "metadata": [
+        {
+          "capability": "financial control",
+          "description": "Calculate synthetic financial snapshot and budget exposure.",
+          "id": "financial-control",
+          "risk": "internal"
+        }
+      ],
+      "remaining": [
+        "financial control"
+      ]
+    },
+    "at": "2026-12-31T00:47:44.145962+00:00"
+  },
+  {
+    "seq": 97,
+    "day": "2027-01-02",
+    "task": "finance",
+    "role": "finance",
+    "event": "skill_activated",
+    "detail": {
+      "instruction_chars": 260,
+      "risk": "internal",
+      "skill": "financial-control"
+    },
+    "at": "2026-12-31T00:47:44.146150+00:00"
+  },
+  {
+    "seq": 98,
+    "day": "2027-01-02",
+    "task": "finance",
+    "role": "finance",
+    "event": "skill_completed",
+    "detail": {
+      "capability": "financial control",
+      "skill": "financial-control"
+    },
+    "at": "2026-12-31T00:47:44.146368+00:00"
+  },
+  {
+    "seq": 99,
+    "day": "2027-01-02",
+    "task": "finance",
+    "role": "finance",
+    "event": "agent_completed",
+    "detail": {},
+    "at": "2026-12-31T00:47:44.146617+00:00"
+  },
+  {
+    "seq": 100,
+    "day": "2027-01-02",
+    "task": "analytics",
+    "role": "analytics",
+    "event": "agent_started",
+    "detail": {
+      "persona": "Avery",
+      "title": "Analytics Lead"
+    },
+    "at": "2026-12-31T00:47:44.146908+00:00"
+  },
+  {
+    "seq": 101,
+    "day": "2027-01-02",
+    "task": "analytics",
+    "role": "analytics",
+    "event": "skill_discovery",
+    "detail": {
+      "full_instructions_loaded": false,
+      "metadata": [
+        {
+          "capability": "performance analysis",
+          "description": "Calculate funnel metrics from sample outcomes.",
+          "id": "performance-analysis",
+          "risk": "internal"
+        }
+      ],
+      "remaining": [
+        "performance analysis",
+        "learning feedback"
+      ]
+    },
+    "at": "2026-12-31T00:47:44.146968+00:00"
+  },
+  {
+    "seq": 102,
+    "day": "2027-01-02",
+    "task": "analytics",
+    "role": "analytics",
+    "event": "skill_activated",
+    "detail": {
+      "instruction_chars": 227,
+      "risk": "internal",
+      "skill": "performance-analysis"
+    },
+    "at": "2026-12-31T00:47:44.147161+00:00"
+  },
+  {
+    "seq": 103,
+    "day": "2027-01-02",
+    "task": "analytics",
+    "role": "analytics",
+    "event": "skill_completed",
+    "detail": {
+      "capability": "performance analysis",
+      "skill": "performance-analysis"
+    },
+    "at": "2026-12-31T00:47:44.147284+00:00"
+  },
+  {
+    "seq": 104,
+    "day": "2027-01-02",
+    "task": "analytics",
+    "role": "analytics",
+    "event": "skill_discovery",
+    "detail": {
+      "full_instructions_loaded": false,
+      "metadata": [
+        {
+          "capability": "learning feedback",
+          "description": "Create a next-day experiment based on analysis.",
+          "id": "learning-feedback",
+          "risk": "internal"
+        }
+      ],
+      "remaining": [
+        "learning feedback"
+      ]
+    },
+    "at": "2026-12-31T00:47:44.147356+00:00"
+  },
+  {
+    "seq": 105,
+    "day": "2027-01-02",
+    "task": "analytics",
+    "role": "analytics",
+    "event": "skill_activated",
+    "detail": {
+      "instruction_chars": 253,
+      "risk": "internal",
+      "skill": "learning-feedback"
+    },
+    "at": "2026-12-31T00:47:44.147685+00:00"
+  },
+  {
+    "seq": 106,
+    "day": "2027-01-02",
+    "task": "analytics",
+    "role": "analytics",
+    "event": "skill_completed",
+    "detail": {
+      "capability": "learning feedback",
+      "skill": "learning-feedback"
+    },
+    "at": "2026-12-31T00:47:44.148247+00:00"
+  },
+  {
+    "seq": 107,
+    "day": "2027-01-02",
+    "task": "analytics",
+    "role": "analytics",
+    "event": "agent_completed",
+    "detail": {},
+    "at": "2026-12-31T00:47:44.148348+00:00"
+  },
+  {
+    "seq": 108,
+    "day": "2027-01-02",
+    "task": "digest",
+    "role": "ceo",
+    "event": "agent_started",
+    "detail": {
+      "persona": "Alex",
+      "title": "CEO"
+    },
+    "at": "2026-12-31T00:47:44.148494+00:00"
+  },
+  {
+    "seq": 109,
+    "day": "2027-01-02",
+    "task": "digest",
+    "role": "ceo",
+    "event": "skill_discovery",
+    "detail": {
+      "full_instructions_loaded": false,
+      "metadata": [
+        {
+          "capability": "executive reporting",
+          "description": "Create leadership digest and decision queue.",
+          "id": "executive-reporting",
+          "risk": "internal"
+        }
+      ],
+      "remaining": [
+        "executive reporting"
+      ]
+    },
+    "at": "2026-12-31T00:47:44.148545+00:00"
+  },
+  {
+    "seq": 110,
+    "day": "2027-01-02",
+    "task": "digest",
+    "role": "ceo",
+    "event": "skill_activated",
+    "detail": {
+      "instruction_chars": 227,
+      "risk": "internal",
+      "skill": "executive-reporting"
+    },
+    "at": "2026-12-31T00:47:44.148962+00:00"
+  },
+  {
+    "seq": 111,
+    "day": "2027-01-02",
+    "task": "digest",
+    "role": "ceo",
+    "event": "skill_completed",
+    "detail": {
+      "capability": "executive reporting",
+      "skill": "executive-reporting"
+    },
+    "at": "2026-12-31T00:47:44.149307+00:00"
+  },
+  {
+    "seq": 112,
+    "day": "2027-01-02",
+    "task": "digest",
+    "role": "ceo",
+    "event": "agent_completed",
+    "detail": {},
+    "at": "2026-12-31T00:47:44.149661+00:00"
+  }
+]

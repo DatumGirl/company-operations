@@ -1,0 +1,192 @@
+[
+  {
+    "task": "kickoff",
+    "capability": "operating plan",
+    "body": {
+      "budget_usd": 40,
+      "mission": "Help small businesses automate repetitive workflows with privacy-first AI.",
+      "prior_learning": {},
+      "priority": "Validate a new workflow pain point.",
+      "task_count": 8
+    }
+  },
+  {
+    "task": "research",
+    "capability": "market research",
+    "body": {
+      "recommendation": "Test appointment-follow-up automation with local service businesses.",
+      "signals": [
+        {
+          "evidence": "synthetic survey: 12 of 20 respondents",
+          "pain": "manual appointment follow-up",
+          "segment": "local service businesses"
+        },
+        {
+          "evidence": "synthetic interviews: 7 of 10 respondents",
+          "pain": "repetitive support triage",
+          "segment": "small SaaS teams"
+        }
+      ],
+      "source": "synthetic fixture"
+    }
+  },
+  {
+    "task": "delivery",
+    "capability": "delivery planning",
+    "body": {
+      "next_steps": "Test failover on P-1; confirm acceptance criteria on P-2.",
+      "projects": [
+        {
+          "id": "P-1",
+          "name": "Appointment automation proof of concept",
+          "status": "testing"
+        },
+        {
+          "id": "P-2",
+          "name": "Support routing demo",
+          "status": "planning"
+        }
+      ],
+      "risk": "No production deployments in this simulation."
+    }
+  },
+  {
+    "task": "campaign",
+    "capability": "content strategy",
+    "body": {
+      "channel": "LinkedIn",
+      "draft": "Stop losing time to appointment reminders. Request a demo of a privacy-first workflow.",
+      "experiment": "Establish a baseline",
+      "kpi": "qualified demo requests",
+      "status": "internal draft",
+      "variants": [
+        "Stop losing time to appointment reminders. Request a demo of a privacy-first workflow."
+      ]
+    }
+  },
+  {
+    "task": "campaign",
+    "capability": "distribution proposal",
+    "body": {
+      "approval_id": "2027-01-01:campaign:publish_campaign",
+      "proposed_spend_usd": 20,
+      "status": "approval required"
+    }
+  },
+  {
+    "task": "pipeline",
+    "capability": "lead qualification",
+    "body": {
+      "qualified": [
+        {
+          "company": "Sample Dental",
+          "fit": 0.9,
+          "id": "L-101"
+        },
+        {
+          "company": "Example SaaS",
+          "fit": 0.8,
+          "id": "L-102"
+        }
+      ],
+      "source": "synthetic fixture",
+      "summary": "Prioritize leads with confirmed workflow pain; validate fit before a demo."
+    }
+  },
+  {
+    "task": "pipeline",
+    "capability": "outreach proposal",
+    "body": {
+      "approval_id": "2027-01-01:pipeline:contact_leads",
+      "lead_count": 2,
+      "status": "approval required"
+    }
+  },
+  {
+    "task": "support",
+    "capability": "support triage",
+    "body": {
+      "status": "internal support draft only",
+      "tickets": [
+        {
+          "id": "T-1",
+          "issue": "Demo scheduling webhook timeout",
+          "severity": "high"
+        },
+        {
+          "id": "T-2",
+          "issue": "How to export a report",
+          "severity": "low"
+        }
+      ],
+      "triage": "Escalate T-1 to operations; draft export instructions for T-2."
+    }
+  },
+  {
+    "task": "finance",
+    "capability": "financial control",
+    "body": {
+      "cash_usd": 5000,
+      "operating_cost_usd": 240,
+      "operating_profit_usd": 360,
+      "pending_spend_usd": 20.0,
+      "recognized_revenue_usd": 600,
+      "remaining_budget_usd": 20.0,
+      "simulated_approved_spend_usd": 0,
+      "source": "synthetic fixture"
+    }
+  },
+  {
+    "task": "analytics",
+    "capability": "performance analysis",
+    "body": {
+      "click_to_lead": 0.0625,
+      "clicks": 48,
+      "ctr": 0.04,
+      "impressions": 1200,
+      "lead_to_sale": 0.3333333333333333,
+      "qualified_leads": 3,
+      "revenue_usd": 300,
+      "sales": 1,
+      "source": "synthetic prior-day fixture; do not treat as today’s results"
+    }
+  },
+  {
+    "task": "analytics",
+    "capability": "learning feedback",
+    "body": {
+      "data_source": "synthetic prior-day fixture; do not treat as today’s results",
+      "hypothesis": "Test a clearer demo CTA rather than increasing spend.",
+      "next_experiment": "Compare two CTA drafts; collect enough evidence before scaling."
+    }
+  },
+  {
+    "task": "digest",
+    "capability": "executive reporting",
+    "body": {
+      "company": "Northstar AI Studio",
+      "day": "2027-01-01",
+      "disclaimer": "Simulated company; no real-world actions executed.",
+      "next_day_learning": {
+        "data_source": "synthetic prior-day fixture; do not treat as today’s results",
+        "hypothesis": "Test a clearer demo CTA rather than increasing spend.",
+        "next_experiment": "Compare two CTA drafts; collect enough evidence before scaling."
+      },
+      "pending_approvals": [
+        "2027-01-01:campaign:publish_campaign",
+        "2027-01-01:pipeline:contact_leads"
+      ],
+      "summary": "Prepared market, campaign, sales, operations, customer support, finance and analytics work. Founder review required for distribution and outreach.",
+      "workstreams": {
+        "analytics": "done",
+        "campaign": "done",
+        "delivery": "done",
+        "finance": "done",
+        "kickoff": "done",
+        "pipeline": "done",
+        "research": "done",
+        "support": "done"
+      }
+    }
+  }
+]

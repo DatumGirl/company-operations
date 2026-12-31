@@ -143,3 +143,7 @@ tests/
 Replace only trusted adapters with authorized CRM, analytics, ticketing, content publishing and billing connectors. Add authenticated approvals, least-privilege credentials per role, idempotency keys and transaction reconciliation, privacy controls, real budget enforcement, model token/cost caps, eval datasets, human escalation, concurrency-safe queues and a scheduler. Keep production external actions disabled until the appropriate explicitly approved policy and integration tests are in place. This single-process prototype is not a production-ready autonomous legal entity or a real-world business execution system.
 
 Inspired by the general concept of a founder overseeing an AI-assisted business team. No source video or third-party code is included.
+
+## Ten-minute walkthrough
+
+See [demo/](demo/README.md) for the actual two-day run outputs, audit traces, reproducible script and narrated walkthrough.

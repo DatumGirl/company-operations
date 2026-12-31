@@ -1,0 +1,122 @@
+[
+  {
+    "scene": 1,
+    "title": "The autonomous company experiment",
+    "start_seconds": 0,
+    "end_seconds": 26.45
+  },
+  {
+    "scene": 2,
+    "title": "Run the project",
+    "start_seconds": 26.45,
+    "end_seconds": 55.6
+  },
+  {
+    "scene": 3,
+    "title": "Personality is configuration",
+    "start_seconds": 55.6,
+    "end_seconds": 83.78
+  },
+  {
+    "scene": 4,
+    "title": "The one reusable agent",
+    "start_seconds": 83.78,
+    "end_seconds": 112.72
+  },
+  {
+    "scene": 5,
+    "title": "Progressive skill discovery",
+    "start_seconds": 112.72,
+    "end_seconds": 142.29
+  },
+  {
+    "scene": 6,
+    "title": "Starting the business day",
+    "start_seconds": 142.29,
+    "end_seconds": 172.24
+  },
+  {
+    "scene": 7,
+    "title": "Dependencies and handoffs",
+    "start_seconds": 172.24,
+    "end_seconds": 203.24
+  },
+  {
+    "scene": 8,
+    "title": "Research takes the first workstream",
+    "start_seconds": 203.24,
+    "end_seconds": 233.53
+  },
+  {
+    "scene": 9,
+    "title": "Marketing: first discover content",
+    "start_seconds": 233.53,
+    "end_seconds": 264.54
+  },
+  {
+    "scene": 10,
+    "title": "Marketing: discover the next skill",
+    "start_seconds": 264.54,
+    "end_seconds": 295.4
+  },
+  {
+    "scene": 11,
+    "title": "Sales: qualify, then propose",
+    "start_seconds": 295.4,
+    "end_seconds": 327.52
+  },
+  {
+    "scene": 12,
+    "title": "Operations and customer support",
+    "start_seconds": 327.52,
+    "end_seconds": 356.6
+  },
+  {
+    "scene": 13,
+    "title": "Finance guards the budget",
+    "start_seconds": 356.6,
+    "end_seconds": 386.08
+  },
+  {
+    "scene": 14,
+    "title": "Analytics and learning",
+    "start_seconds": 386.08,
+    "end_seconds": 415.14
+  },
+  {
+    "scene": 15,
+    "title": "End-of-day executive digest",
+    "start_seconds": 415.14,
+    "end_seconds": 443.6
+  },
+  {
+    "scene": 16,
+    "title": "Review and approve selectively",
+    "start_seconds": 443.6,
+    "end_seconds": 474.27
+  },
+  {
+    "scene": 17,
+    "title": "Day two: the feedback loop",
+    "start_seconds": 474.27,
+    "end_seconds": 502.9
+  },
+  {
+    "scene": 18,
+    "title": "Swap in a real model",
+    "start_seconds": 502.9,
+    "end_seconds": 531.76
+  },
+  {
+    "scene": 19,
+    "title": "How to make this production-ready",
+    "start_seconds": 531.76,
+    "end_seconds": 564.8
+  },
+  {
+    "scene": 20,
+    "title": "Recap: the operating company",
+    "start_seconds": 564.8,
+    "end_seconds": 600.0
+  }
+]
