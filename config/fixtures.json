@@ -1,0 +1,12 @@
+{
+  "market_signals": [
+    {"segment":"local service businesses", "pain":"manual appointment follow-up", "evidence":"synthetic survey: 12 of 20 respondents"},
+    {"segment":"small SaaS teams", "pain":"repetitive support triage", "evidence":"synthetic interviews: 7 of 10 respondents"}
+  ],
+  "leads": [{"id":"L-101","company":"Sample Dental","fit":0.9},{"id":"L-102","company":"Example SaaS","fit":0.8},{"id":"L-103","company":"Demo Shop","fit":0.4}],
+  "projects": [{"id":"P-1","name":"Appointment automation proof of concept","status":"testing"},{"id":"P-2","name":"Support routing demo","status":"planning"}],
+  "tickets": [{"id":"T-1","issue":"Demo scheduling webhook timeout","severity":"high"},{"id":"T-2","issue":"How to export a report","severity":"low"}],
+  "finance":{"cash_usd":5000,"recognized_revenue_usd":600,"operating_cost_usd":240},
+  "prior_day_metrics":{"impressions":1200,"clicks":48,"qualified_leads":3,"sales":1,"revenue_usd":300},
+  "note":"All records and metrics are fictional fixtures, not live results."
+}

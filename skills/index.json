@@ -1,0 +1,125 @@
+[
+  {
+    "id": "operating-plan",
+    "description": "Set goals, budget and delegate work.",
+    "capability": "operating plan",
+    "scope": "strategy",
+    "adapter": "plan",
+    "risk": "internal",
+    "requires": []
+  },
+  {
+    "id": "market-research",
+    "description": "Study a synthetic market and identify opportunity.",
+    "capability": "market research",
+    "scope": "research",
+    "adapter": "market",
+    "risk": "internal",
+    "requires": []
+  },
+  {
+    "id": "market-research-lite",
+    "description": "Quick alternative for a time-constrained market scan.",
+    "capability": "market research",
+    "scope": "research",
+    "adapter": "market",
+    "risk": "internal",
+    "requires": []
+  },
+  {
+    "id": "content-strategy",
+    "description": "Draft an experiment from the market findings.",
+    "capability": "content strategy",
+    "scope": "marketing",
+    "adapter": "content",
+    "risk": "internal",
+    "requires": []
+  },
+  {
+    "id": "distribution-proposal",
+    "description": "Request an approval to publish a campaign and allocate budget.",
+    "capability": "distribution proposal",
+    "scope": "marketing",
+    "adapter": "distribution",
+    "risk": "approval",
+    "requires": [
+      "content strategy"
+    ]
+  },
+  {
+    "id": "lead-qualification",
+    "description": "Score sample inbound opportunities.",
+    "capability": "lead qualification",
+    "scope": "sales",
+    "adapter": "qualify",
+    "risk": "internal",
+    "requires": []
+  },
+  {
+    "id": "outreach-proposal",
+    "description": "Draft an outreach request for qualified leads.",
+    "capability": "outreach proposal",
+    "scope": "sales",
+    "adapter": "outreach",
+    "risk": "approval",
+    "requires": [
+      "lead qualification"
+    ]
+  },
+  {
+    "id": "delivery-planning",
+    "description": "Review backlog and plan quality gates.",
+    "capability": "delivery planning",
+    "scope": "delivery",
+    "adapter": "delivery",
+    "risk": "internal",
+    "requires": []
+  },
+  {
+    "id": "support-triage",
+    "description": "Categorize customer requests and create internal reply drafts.",
+    "capability": "support triage",
+    "scope": "support",
+    "adapter": "support",
+    "risk": "internal",
+    "requires": []
+  },
+  {
+    "id": "financial-control",
+    "description": "Calculate synthetic financial snapshot and budget exposure.",
+    "capability": "financial control",
+    "scope": "finance",
+    "adapter": "finance",
+    "risk": "internal",
+    "requires": []
+  },
+  {
+    "id": "performance-analysis",
+    "description": "Calculate funnel metrics from sample outcomes.",
+    "capability": "performance analysis",
+    "scope": "analytics",
+    "adapter": "analytics",
+    "risk": "internal",
+    "requires": []
+  },
+  {
+    "id": "learning-feedback",
+    "description": "Create a next-day experiment based on analysis.",
+    "capability": "learning feedback",
+    "scope": "analytics",
+    "adapter": "learn",
+    "risk": "internal",
+    "requires": [
+      "performance analysis"
+    ]
+  },
+  {
+    "id": "executive-reporting",
+    "description": "Create leadership digest and decision queue.",
+    "capability": "executive reporting",
+    "scope": "reporting",
+    "adapter": "report",
+    "risk": "internal",
+    "requires": []
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "name": "Northstar AI Studio",
+  "mission": "Help small businesses automate repetitive workflows with privacy-first AI.",
+  "daily_budget_usd": 40,
+  "max_steps_per_task": 6,
+  "roles": {
+    "ceo": {"name":"Alex", "title":"CEO", "personality":"Strategic, decisive, outcome-oriented. Prioritize cash, customer value and controlled growth.", "scopes":["strategy","reporting"]},
+    "research": {"name":"Riya", "title":"Market Researcher", "personality":"Evidence-first, skeptical, curious. Separate facts from hypotheses.", "scopes":["research"]},
+    "marketing": {"name":"Maya", "title":"Growth Marketer", "personality":"Creative and empathetic. Make measurable experiments; avoid unsupported claims.", "scopes":["marketing"]},
+    "sales": {"name":"Sam", "title":"Sales Lead", "personality":"Consultative and structured. Qualify before outreach; never overpromise.", "scopes":["sales"]},
+    "delivery": {"name":"Jordan", "title":"Operations Lead", "personality":"Pragmatic and reliability-focused. Own delivery quality and risk.", "scopes":["delivery"]},
+    "support": {"name":"Taylor", "title":"Customer Success", "personality":"Patient, precise and customer-centered. Escalate unresolved issues.", "scopes":["support"]},
+    "finance": {"name":"Morgan", "title":"Finance Controller", "personality":"Conservative and quantitative. Protect cash and distinguish proposed from incurred cost.", "scopes":["finance"]},
+    "analytics": {"name":"Avery", "title":"Analytics Lead", "personality":"Experimental and statistically cautious. Close the loop with measured results.", "scopes":["analytics"]}
+  },
+  "workflow": [
+    {"id":"research","role":"research","goal":"Identify customer pain and promising market segment","needs":["market research"],"depends_on":[]},
+    {"id":"campaign","role":"marketing","goal":"Draft campaign and propose distribution","needs":["content strategy","distribution proposal"],"depends_on":["research"]},
+    {"id":"pipeline","role":"sales","goal":"Qualify inbound opportunities and draft outreach","needs":["lead qualification","outreach proposal"],"depends_on":["research"]},
+    {"id":"delivery","role":"delivery","goal":"Plan delivery from the customer backlog","needs":["delivery planning"],"depends_on":[]},
+    {"id":"support","role":"support","goal":"Triage customer requests and draft replies","needs":["support triage"],"depends_on":["delivery"]},
+    {"id":"finance","role":"finance","goal":"Review financial position and proposed spending","needs":["financial control"],"depends_on":["campaign","pipeline","delivery"]},
+    {"id":"analytics","role":"analytics","goal":"Assess synthetic prior-day outcomes and recommend next experiments","needs":["performance analysis","learning feedback"],"depends_on":["campaign","pipeline","support","finance"]},
+    {"id":"digest","role":"ceo","goal":"Summarize company performance, risk, decisions and next steps","needs":["executive reporting"],"depends_on":["analytics","finance"]}
+  ]
+}
